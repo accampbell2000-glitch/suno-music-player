@@ -11249,9 +11249,9 @@ const definitions: CalculatorDefinition[] = [
 			},
 		],
 		seo: {
-			title: "Sandwich Quantity Calculator - Sandwiches & Pieces | CalcForged",
+			title: "Sandwich Calculator: How Many Sandwiches Per Person | CalcForged",
 			description:
-				"Estimate how many whole sandwiches to prepare, how many halves or quarters to serve, and an optional event buffer.",
+				"How many sandwiches per person for a party or event. Whole, half and quarter counts with a buffer for big appetites, sized to your guest count.",
 			h1: "Sandwich quantity calculator",
 			intro:
 				"Planning sandwiches for a group is easier when the serving plan is clear. Enter your guest count, choose whether sandwiches are the main meal or part of a larger spread, then set a buffer and serving cut. The calculator rounds up to whole sandwiches and shows the piece count for your platter. Treat the portions as planning estimates; appetites, sandwich size, and other food on the table all matter.",
